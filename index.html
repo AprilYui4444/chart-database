@@ -123,7 +123,8 @@ h1 { margin: 6px 0 0; font: 700 clamp(30px, 6vw, 46px)/1.05 var(--display); lett
 .pbar i { display: block; height: 100%; width: 0; background: var(--ink); }
 .ptime { font: 500 12px/1 var(--mono); color: var(--ink-2); min-width: 3.2em; text-align: right; }
 .ov { margin: 0; }
-.cdir { margin-bottom: 6px; }
+.cdir { margin-bottom: 6px; display: flex; flex-wrap: wrap; gap: 6px; }
+.cdir button:disabled { opacity: .4; cursor: default; }
 .cdir button { padding: 5px 12px; border: 1px solid var(--line); border-radius: 8px; background: var(--surface); font-size: 13px; }
 .cdir button:hover { border-color: var(--ink-2); }
 .cview { height: 460px; overflow-y: auto; border-radius: 8px; background: #14161f; overscroll-behavior: contain; position: relative; }
@@ -297,7 +298,8 @@ async function mountChart(s) {
     catch (e) { box.textContent = "譜面資料載入失敗"; return; }
   }
   if (!document.body.contains(box)) return;
-  const PPB = 34, GUT = 8, RG = 36, PAD = 36, VH = 460;
+  const ZS = [24, 34, 48, 68, 96]; let zi = 3; try { const z = +localStorage.getItem("chartdb-zoom"); if (z >= 0 && z < ZS.length && localStorage.getItem("chartdb-zoom") !== null) zi = z; } catch (e) {}
+  let PPB = ZS[zi]; const GUT = 8, RG = 36, PAD = 36, VH = 460;
   const W = Math.max(260, box.clientWidth || 340), NC = data.n.some(r => r[1] === 4) ? 5 : 4, LW = (W - GUT - RG) / NC, TX = GUT + LW * NC + 5;
   if (NC === 5 && $("ccap")) $("ccap").textContent = "譜面一覽：時間方向可用上方按鈕切換，數字是小節編號，可上下捲動。五條軌道由左到右為 1、2、中間（金色圓點）、3、4 軌。";
   const colOf = d => NC === 5 ? (d === 4 ? 2 : d < 2 ? d : d + 1) : d;
@@ -309,7 +311,7 @@ async function mountChart(s) {
   const N = data.n.map(([t, d, l, k, dv]) => ({ b0: bpos(t), b1: l > 60 ? bpos(t + l) : null, d, k, div: dv }));
   let Bm = 4; for (const n of N) { const v = n.b1 ?? n.b0; if (v > Bm) Bm = v; }
   const Btot = Bm + 4;
-  const H = Math.ceil(Btot * PPB + PAD * 2);
+  let H = Math.ceil(Btot * PPB + PAD * 2);
   let up = false;
   try { up = localStorage.getItem("chartdb-cdir") === "up"; } catch (e) {}
   const Y = b => up ? H - PAD - b * PPB : PAD + b * PPB;
@@ -327,6 +329,7 @@ async function mountChart(s) {
     ctx.font = "10px ui-monospace, monospace"; ctx.textBaseline = "middle";
     for (let b = Math.max(0, bLo); b <= bHi; b++) {
       const y = Y(b), bar = b % 4 === 0;
+      if (!bar && PPB < 34) continue;
       ctx.fillStyle = bar ? "rgba(255,255,255,.35)" : "rgba(255,255,255,.08)";
       ctx.fillRect(GUT, y, LW * NC, bar ? 1.5 : 1);
       if (bar) {
@@ -334,7 +337,7 @@ async function mountChart(s) {
         if ((b / 4) % 4 === 0) { const s2 = Math.max(0, tAt(b) / 1000); ctx.fillStyle = "#5d6685"; ctx.fillText(Math.floor(s2 / 60) + ":" + String(Math.floor(s2 % 60)).padStart(2, "0"), TX, up ? y + 6 : y + 20); }
       }
     }
-    const lo = st - 20, hi = st + VH + 20;
+    const lo = st - 20, hi = st + VH + 20, NH = Math.max(6, Math.min(11, PPB * .15));
     const rr = (x, y, w, h, r) => { ctx.beginPath(); ctx.roundRect(x, y, w, h, r); };
     const dotAt = (cx, y, r, col) => { ctx.fillStyle = col; ctx.beginPath(); ctx.arc(cx, y, r, 0, 6.3); ctx.fill(); };
     for (const n of N) {
@@ -359,7 +362,7 @@ async function mountChart(s) {
         for (let k = n.k === 3 ? 1 : 0, bb = n.b0; (bb = n.b0 + k * sb) <= (n.b1 ?? n.b0) + 0.001; k++) dotAt(cx, Y(bb), Math.max(1.4, Math.min(3.2, sb * PPB * .36)), col);
       }
       if (n.k === 1) dotAt(cx, y0, LW * .15, col);
-      else if (n.k !== 2) { ctx.fillStyle = col; rr(x + LW * .1, y0 - 5, LW * .8, 10, 5); ctx.fill(); ctx.fillStyle = "#ffffff44"; rr(x + LW * .18, y0 - 4, LW * .64, 3, 1.5); ctx.fill(); }
+      else if (n.k !== 2) { ctx.fillStyle = col; rr(x + LW * .1, y0 - NH / 2, LW * .8, NH, NH / 2); ctx.fill(); ctx.fillStyle = "#ffffff44"; rr(x + LW * .18, y0 - NH / 2 + 1, LW * .64, Math.max(2, NH * .3), 1); ctx.fill(); }
     }
   };
   box.addEventListener("scroll", () => requestAnimationFrame(draw));
@@ -367,6 +370,15 @@ async function mountChart(s) {
   const label = () => { $("cdir").textContent = up ? "↑ 由下往上" : "↓ 由上往下"; };
   $("cdir").onclick = () => { up = !up; try { localStorage.setItem("chartdb-cdir", up ? "up" : "down"); } catch (e) {} label(); toStart(); draw(); };
   label(); toStart(); draw();
+  const zb = (d) => () => {
+    const nz = Math.max(0, Math.min(ZS.length - 1, zi + d)); if (nz === zi) return;
+    const st = box.scrollTop, bc = up ? (H - PAD - (st + VH / 2)) / PPB : (st + VH / 2 - PAD) / PPB;
+    zi = nz; PPB = ZS[zi]; try { localStorage.setItem("chartdb-zoom", String(zi)); } catch (e) {}
+    H = Math.ceil(Btot * PPB + PAD * 2); $("cspace").style.height = H + "px";
+    box.scrollTop = Math.max(0, up ? H - PAD - bc * PPB - VH / 2 : PAD + bc * PPB - VH / 2); draw(); zlab();
+  };
+  const zlab = () => { if ($("zout")) { $("zout").disabled = zi === 0; $("zin").disabled = zi === ZS.length - 1; } };
+  if ($("zin")) { $("zin").onclick = zb(1); $("zout").onclick = zb(-1); zlab(); }
 }
 function playReveal() {
   const p = $("panel");
@@ -529,7 +541,7 @@ function open(id, from) {
         <div><dt>遊玩時長</dt><dd>${s.dur || "—"}</dd></div>
         <div><dt>物量</dt><dd>${fmtN(s.notes)}</dd></div>
       </dl>
-      ${s.audio || s.chart || s.chartdata ? `<div class="media">${s.audio ? `<div class="player"><button type="button" class="play" id="play" aria-label="試聽">▶</button><div class="pbar"><i id="pfill"></i></div><span class="ptime" id="ptime">0:30</span></div>` : ""}${s.chart || s.chartdata ? `<figure class="ov"><div class="cdir"><button type="button" id="cdir"></button></div><div class="cview" id="cview"><div class="cspace" id="cspace"><canvas id="ccv"></canvas></div></div><figcaption id="ccap">譜面一覽：時間方向可用上方按鈕切換，數字是小節編號，可上下捲動。四條軌道由左到右為 1–4 軌。</figcaption></figure>` : ""}</div>` : ""}
+      ${s.audio || s.chart || s.chartdata ? `<div class="media">${s.audio ? `<div class="player"><button type="button" class="play" id="play" aria-label="試聽">▶</button><div class="pbar"><i id="pfill"></i></div><span class="ptime" id="ptime">0:30</span></div>` : ""}${s.chart || s.chartdata ? `<figure class="ov"><div class="cdir"><button type="button" id="cdir"></button><button type="button" id="zout" aria-label="縮小">－ 縮小</button><button type="button" id="zin" aria-label="放大">＋ 放大</button></div><div class="cview" id="cview"><div class="cspace" id="cspace"><canvas id="ccv"></canvas></div></div><figcaption id="ccap">譜面一覽：時間方向可用上方按鈕切換，數字是小節編號，可上下捲動。四條軌道由左到右為 1–4 軌。</figcaption></figure>` : ""}</div>` : ""}
       ${scaleHtml(s)}`}
       ${s.enc && !s._lock ? `<button type="button" class="relock" id="relock">🔒 重新上鎖</button>` : ""}
       <div class="nav"><button type="button" id="prev" ${prev ? "" : "disabled"}>← ${prev ? esc(prev.title.slice(0, 18)) : "上一首"}</button><button type="button" id="next" ${next ? "" : "disabled"}>${next ? esc(next.title.slice(0, 18)) : "下一首"} →</button></div>
