@@ -56,7 +56,7 @@
    "audio": "preview/kairos.mp3",
    "chart": "chart/kairos.json",
    "plus": true,
-   "videoPending": true
+   "video": "YFaq3eLGRfk"
   },
   {
    "id": "solitary-dream",
@@ -172,7 +172,7 @@
    "charter": "404 - NOT FOUND -",
    "audio": "preview/null-override.mp3",
    "chart": "chart/null-override.json",
-   "videoPending": true
+   "video": "4fBP1nDzpiA"
   },
   {
    "id": "distant-call",
@@ -349,7 +349,7 @@
    "audio": "preview/hydra.mp3",
    "chart": "chart/hydra.json",
    "plus": true,
-   "videoPending": true
+   "video": "PIWO9JMP8L4"
   },
   {
    "id": "7-wonders",
@@ -388,7 +388,7 @@
    "audio": "preview/cybernetic-vampire.mp3",
    "chart": "chart/cybernetic-vampire.json",
    "plus": true,
-   "videoPending": true
+   "video": "cTnZOsO0Zlc"
   },
   {
    "id": "nox-silva",
@@ -506,7 +506,7 @@
    "audio": "preview/endtime.mp3",
    "chart": "chart/endtime.json",
    "plus": true,
-   "videoPending": true
+   "video": "5_v5I30vVSg"
   },
   {
    "id": "bloom-in-two",
@@ -545,7 +545,7 @@
    "charter": "Yui of the moon",
    "audio": "preview/gessou.mp3",
    "chart": "chart/gessou.json",
-   "videoPending": true
+   "video": "QoVr_t2qnR0"
   },
   {
    "id": "cataclysm-cry",
@@ -660,7 +660,7 @@
    "audio": "preview/solarorbit-connected-with-the-espabrothe.mp3",
    "chart": "chart/solarorbit-connected-with-the-espabrothe.json",
    "plus": true,
-   "videoPending": true
+   "video": "wro7ZkXwOok"
   },
   {
    "id": "hatsune-concerto-no-01-suisei",
@@ -755,7 +755,7 @@
    "charter": "Yui",
    "audio": "preview/phantom-crisis.mp3",
    "chart": "chart/phantom-crisis.json",
-   "videoPending": true
+   "video": "UaurIjbOq2o"
   },
   {
    "id": "antikythera",
@@ -1103,7 +1103,8 @@
    "charter": "What is real……?",
    "audio": "preview/true-home-true-world.mp3",
    "chart": "chart/true-home-true-world.json",
-   "illust": "Don't look back - [ Based on Phigros ]"
+   "illust": "Don't look back - [ Based on Phigros ]",
+   "video": "7poVY5trerY"
   },
   {
    "id": "ametrine",
@@ -1122,7 +1123,8 @@
    "audio": "preview/ametrine.mp3",
    "chart": "chart/ametrine.json",
    "illust": "Citrine[ Based on Phigros ]",
-   "plus": true
+   "plus": true,
+   "video": "W2O-mr_ok9Q"
   },
   {
    "id": "petrichor",
@@ -1141,7 +1143,8 @@
    "audio": "preview/petrichor.mp3",
    "chart": "chart/petrichor.json",
    "illust": "Morrowmist - Lunéveil[ Based on Phigros ]",
-   "plus": true
+   "plus": true,
+   "video": "_2seees4H3A"
   },
   {
    "id": "desultory-signals",
@@ -1289,7 +1292,8 @@
    "audio": "preview/straight-into-the-lights.mp3",
    "chart": "chart/straight-into-the-lights.json",
    "illust": "Asteria × Axiom",
-   "plus": true
+   "plus": true,
+   "video": "dcXyZGK0KwA"
   },
   {
    "id": "psi",
@@ -1307,7 +1311,45 @@
    "charter": "a-4ri feat.しがつゆい",
    "audio": "preview/psi.mp3",
    "chart": "chart/psi.json",
-   "illust": "はきゅ"
+   "illust": "はきゅ",
+   "video": "CeCMHAeTSwY"
+  },
+  {
+   "id": "kore-wa-suteki-na-mahou",
+   "title": "⊇繧�ﾚよ☆ｽ〒≠ﾅょ魔シ去❣❗⋆｡:ﾟ･*☽",
+   "sub": "",
+   "ver": 4,
+   "kind": "Master",
+   "bpm": "180",
+   "meter": "",
+   "level": 13,
+   "constant": 13.7,
+   "dur": "2:48",
+   "notes": 1457,
+   "composer": "佐藤乃子(@n_nc310)",
+   "charter": "",
+   "illust": "A4ri//404-*",
+   "audio": "preview/kore-wa-suteki-na-mahou.mp3",
+   "chart": "chart/kore-wa-suteki-na-mahou.json",
+   "plus": true
+  },
+  {
+   "id": "kore-wa-suteki-na-mahou-extra",
+   "title": "⊇繧�ﾚよ☆ｽ〒≠ﾅょ魔シ去❣❗⋆｡:ﾟ･*☽",
+   "sub": "",
+   "ver": 4,
+   "kind": "Extra",
+   "bpm": "180",
+   "meter": "",
+   "level": 16,
+   "constant": 16.1,
+   "dur": "2:48",
+   "notes": 1666,
+   "composer": "佐藤乃子(@n_nc310)",
+   "charter": "",
+   "illust": "A4ri//404-*",
+   "audio": "preview/kore-wa-suteki-na-mahou.mp3",
+   "chart": "chart/kore-wa-suteki-na-mahou-extra.json"
   }
  ]
 }
