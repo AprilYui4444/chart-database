@@ -123,6 +123,12 @@ h1 { margin: 6px 0 0; font: 700 clamp(30px, 6vw, 46px)/1.05 var(--display); lett
 .pbar i { display: block; height: 100%; width: 0; background: var(--ink); }
 .ptime { font: 500 12px/1 var(--mono); color: var(--ink-2); min-width: 3.2em; text-align: right; }
 .ov { margin: 0; }
+.vid { margin: 14px 0 6px; }
+.vid iframe { display: block; width: 100%; aspect-ratio: 16 / 9; border: 0; border-radius: 10px; background: #000; }
+.vthumb { position: relative; display: block; width: 100%; aspect-ratio: 16 / 9; border: 1px solid var(--line); border-radius: 10px; background-size: cover; background-position: center; cursor: pointer; overflow: hidden; }
+.vthumb span { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); padding: 8px 16px; border-radius: 999px; background: rgb(0 0 0 / .7); color: #fff; font: 600 14px/1.4 var(--mono); white-space: nowrap; }
+.vwait { display: grid; place-items: center; width: 100%; aspect-ratio: 16 / 9; border: 1px dashed var(--line); border-radius: 10px; color: var(--ink-2); font: 500 13px/1.6 var(--mono); text-align: center; padding: 0 16px; box-sizing: border-box; }
+.vold { margin: 6px 0 0; font-size: 12px; color: var(--ink-2); }
 .cdir { margin-bottom: 6px; display: flex; flex-wrap: wrap; gap: 6px; }
 .cdir button:disabled { opacity: .4; cursor: default; }
 .cdir button { padding: 5px 12px; border: 1px solid var(--line); border-radius: 8px; background: var(--surface); font-size: 13px; }
@@ -510,6 +516,17 @@ function sync() {
 
 /* detail panel */
 let current = null, opener = null;
+function videoHtml(s) {
+  return `<div class="vid" data-v="${esc(s.video)}"><button type="button" class="vthumb" style="background-image:url(https://i.ytimg.com/vi/${esc(s.video)}/hqdefault.jpg)" aria-label="播放遊玩影片"><span>▶ 觀看遊玩影片</span></button>${s.videoOld ? `<p class="vold">此影片為舊版譜面，與目前譜面略有不同。</p>` : ""}</div>`;
+}
+document.addEventListener("click", e => {
+  const b = e.target.closest(".vthumb"); if (!b) return;
+  const box = b.closest(".vid"); stopAudio();
+  const f = document.createElement("iframe");
+  f.src = "https://www.youtube-nocookie.com/embed/" + encodeURIComponent(box.dataset.v) + "?autoplay=1&rel=0";
+  f.allow = "autoplay; encrypted-media; picture-in-picture; fullscreen"; f.allowFullscreen = true; f.title = "遊玩影片";
+  b.replaceWith(f);
+});
 function scaleHtml(s) {
   const lo = 13, hi = 21, pos = c => `calc(8px + (100% - 16px) * ${(c - lo) / (hi - lo)})`;
   const seen = {};
@@ -542,6 +559,7 @@ function open(id, from) {
         <div><dt>物量</dt><dd>${fmtN(s.notes)}</dd></div>
       </dl>
       ${s.audio || s.chart || s.chartdata ? `<div class="media">${s.audio ? `<div class="player"><button type="button" class="play" id="play" aria-label="試聽">▶</button><div class="pbar"><i id="pfill"></i></div><span class="ptime" id="ptime">0:30</span></div>` : ""}${s.chart || s.chartdata ? `<figure class="ov"><div class="cdir"><button type="button" id="cdir"></button><button type="button" id="zout" aria-label="縮小">－ 縮小</button><button type="button" id="zin" aria-label="放大">＋ 放大</button></div><div class="cview" id="cview"><div class="cspace" id="cspace"><canvas id="ccv"></canvas></div></div><figcaption id="ccap">譜面一覽：時間方向可用上方按鈕切換，數字是小節編號，可上下捲動。四條軌道由左到右為 1–4 軌。</figcaption></figure>` : ""}</div>` : ""}
+      ${s.video ? videoHtml(s) : s.videoPending ? `<div class="vid"><div class="vwait">遊玩影片重新錄製中，暫時還沒有影片</div></div>` : ""}
       ${scaleHtml(s)}`}
       ${s.enc && !s._lock ? `<button type="button" class="relock" id="relock">🔒 重新上鎖</button>` : ""}
       <div class="nav"><button type="button" id="prev" ${prev ? "" : "disabled"}>← ${prev ? esc(prev.title.slice(0, 18)) : "上一首"}</button><button type="button" id="next" ${next ? "" : "disabled"}>${next ? esc(next.title.slice(0, 18)) : "下一首"} →</button></div>

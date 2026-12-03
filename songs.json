@@ -35,7 +35,8 @@
    "illust": "@chunithm-Linked Verse",
    "charter": "It's time say goodbye.",
    "audio": "preview/linked-tune.mp3",
-   "chart": "chart/linked-tune.json"
+   "chart": "chart/linked-tune.json",
+   "video": "GaGZ8vL4stE"
   },
   {
    "id": "kairos",
@@ -54,7 +55,8 @@
    "charter": "[An imperfect story]",
    "audio": "preview/kairos.mp3",
    "chart": "chart/kairos.json",
-   "plus": true
+   "plus": true,
+   "videoPending": true
   },
   {
    "id": "solitary-dream",
@@ -73,7 +75,8 @@
    "charter": "Unfinished Dream",
    "audio": "preview/solitary-dream.mp3",
    "chart": "chart/solitary-dream.json",
-   "plus": true
+   "plus": true,
+   "video": "ZgKBv-1cI1g"
   },
   {
    "id": "soteria",
@@ -91,7 +94,8 @@
    "illust": "A4ri//404-*",
    "charter": "Clinging to fading memories, I wait to turn to ash.",
    "audio": "preview/soteria.mp3",
-   "chart": "chart/soteria.json"
+   "chart": "chart/soteria.json",
+   "video": "hnAYZ63KA9I"
   },
   {
    "id": "vibes-2k20",
@@ -110,7 +114,8 @@
    "charter": "Yuia 4k2160",
    "audio": "preview/vibes-2k20.mp3",
    "chart": "chart/vibes-2k20.json",
-   "plus": true
+   "plus": true,
+   "videoPending": true
   },
   {
    "id": "hemisphere",
@@ -128,7 +133,8 @@
    "illust": "A4ri//404-*",
    "charter": "Dreaming Sakura Festa...",
    "audio": "preview/hemisphere.mp3",
-   "chart": "chart/hemisphere.json"
+   "chart": "chart/hemisphere.json",
+   "video": "MXFHtJSCPl4"
   },
   {
    "id": "heat-abnormal",
@@ -146,7 +152,8 @@
    "illust": "A4ri//404-*[ Based on いよわ ]",
    "charter": "yui feel hot",
    "audio": "preview/heat-abnormal.mp3",
-   "chart": "chart/heat-abnormal.json"
+   "chart": "chart/heat-abnormal.json",
+   "video": "wIFubBp0urw"
   },
   {
    "id": "null-override",
@@ -164,7 +171,8 @@
    "illust": "A4ri//404-*",
    "charter": "404 - NOT FOUND -",
    "audio": "preview/null-override.mp3",
-   "chart": "chart/null-override.json"
+   "chart": "chart/null-override.json",
+   "videoPending": true
   },
   {
    "id": "distant-call",
@@ -183,7 +191,8 @@
    "charter": "UNTITLED",
    "audio": "preview/distant-call.mp3",
    "chart": "chart/distant-call.json",
-   "plus": true
+   "plus": true,
+   "video": "AfhxxH86jRA"
   },
   {
    "id": "quadruplicity",
@@ -202,7 +211,8 @@
    "charter": "四合星座",
    "audio": "preview/quadruplicity.mp3",
    "chart": "chart/quadruplicity.json",
-   "plus": true
+   "plus": true,
+   "video": "qYwy4mCyPuo"
   },
   {
    "id": "sense-of-wonder",
@@ -221,7 +231,8 @@
    "charter": "-For Para -",
    "audio": "preview/sense-of-wonder.mp3",
    "chart": "chart/sense-of-wonder.json",
-   "plus": true
+   "plus": true,
+   "video": "iNp2sKja0rk"
   },
   {
    "id": "technopolis-2085",
@@ -240,7 +251,8 @@
    "charter": "TECHNOPOLIS 4444",
    "audio": "preview/technopolis-2085.mp3",
    "chart": "chart/technopolis-2085.json",
-   "plus": true
+   "plus": true,
+   "video": "9hGIqjj2300"
   },
   {
    "id": "way-home",
@@ -258,7 +270,8 @@
    "illust": "A4ri//404-*",
    "charter": "Yui - 回家的道路 -",
    "audio": "preview/way-home.mp3",
-   "chart": "chart/way-home.json"
+   "chart": "chart/way-home.json",
+   "videoPending": true
   },
   {
    "id": "axium-divergence",
@@ -276,7 +289,8 @@
    "illust": "ツバキ (@tsub4.k1_)",
    "charter": "fate,and no more future",
    "audio": "preview/axium-divergence.mp3",
-   "chart": "chart/axium-divergence.json"
+   "chart": "chart/axium-divergence.json",
+   "video": "RaHh1IbYPBc"
   },
   {
    "id": "labyrinthox",
@@ -294,7 +308,8 @@
    "illust": "A4ri//404-*[ Based on Paradigm : Reboot ]",
    "charter": "Yui -萬徑的迷宮-",
    "audio": "preview/labyrinthox.mp3",
-   "chart": "chart/labyrinthox.json"
+   "chart": "chart/labyrinthox.json",
+   "video": "PXjb39bBxEs"
   },
   {
    "id": "xilx",
@@ -313,7 +328,8 @@
    "charter": "WAHT the CORE?! is Yui!",
    "audio": "preview/xilx.mp3",
    "chart": "chart/xilx.json",
-   "plus": true
+   "plus": true,
+   "video": "p3sS9tO10E4"
   },
   {
    "id": "hydra",
@@ -332,7 +348,8 @@
    "charter": "Yui",
    "audio": "preview/hydra.mp3",
    "chart": "chart/hydra.json",
-   "plus": true
+   "plus": true,
+   "videoPending": true
   },
   {
    "id": "7-wonders",
@@ -350,7 +367,8 @@
    "illust": "A4ri//404-*",
    "charter": "Yui's wonder",
    "audio": "preview/7-wonders.mp3",
-   "chart": "chart/7-wonders.json"
+   "chart": "chart/7-wonders.json",
+   "video": "u7GQTcLVJ7g"
   },
   {
    "id": "cybernetic-vampire",
@@ -369,7 +387,8 @@
    "charter": "Low-speed-challenge",
    "audio": "preview/cybernetic-vampire.mp3",
    "chart": "chart/cybernetic-vampire.json",
-   "plus": true
+   "plus": true,
+   "videoPending": true
   },
   {
    "id": "nox-silva",
@@ -388,7 +407,8 @@
    "illust": "Nox Silva",
    "audio": "preview/nox-silva.mp3",
    "chart": "chart/nox-silva.json",
-   "plus": true
+   "plus": true,
+   "video": "nNNKkGrton0"
   },
   {
    "id": "ternion",
@@ -407,7 +427,8 @@
    "charter": "YuI vs Axreita Vs . Sitamiru Feat. April",
    "audio": "preview/ternion.mp3",
    "chart": "chart/ternion.json",
-   "plus": true
+   "plus": true,
+   "video": "h5OENRKQ_BA"
   },
   {
    "id": "never-say-goodbye",
@@ -426,7 +447,8 @@
    "charter": "- Forever -",
    "audio": "preview/never-say-goodbye.mp3",
    "chart": "chart/never-say-goodbye.json",
-   "plus": true
+   "plus": true,
+   "video": "V-c_KqeQdXo"
   },
   {
    "id": "altra-vita",
@@ -444,7 +466,8 @@
    "illust": "A4ri//404-*",
    "charter": "Yui",
    "audio": "preview/altra-vita.mp3",
-   "chart": "chart/altra-vita.json"
+   "chart": "chart/altra-vita.json",
+   "video": "bCkb6P-EOX0"
   },
   {
    "id": "dread-area",
@@ -462,7 +485,8 @@
    "illust": "A4ri//404-*[ Based on Arcaea ]",
    "charter": "no name - 04 :",
    "audio": "preview/dread-area.mp3",
-   "chart": "chart/dread-area.json"
+   "chart": "chart/dread-area.json",
+   "video": "AM5ZFKvzQaE"
   },
   {
    "id": "endtime",
@@ -481,7 +505,8 @@
    "charter": "Yui [ The End of the Time] x Kururu [ For the MaiMai ]",
    "audio": "preview/endtime.mp3",
    "chart": "chart/endtime.json",
-   "plus": true
+   "plus": true,
+   "videoPending": true
   },
   {
    "id": "bloom-in-two",
@@ -500,7 +525,8 @@
    "charter": "You & Me.",
    "audio": "preview/bloom-in-two.mp3",
    "chart": "chart/bloom-in-two.json",
-   "plus": true
+   "plus": true,
+   "video": "UsjtAxvIGf0"
   },
   {
    "id": "gessou",
@@ -518,7 +544,8 @@
    "illust": "A4ri//404-*",
    "charter": "Yui of the moon",
    "audio": "preview/gessou.mp3",
-   "chart": "chart/gessou.json"
+   "chart": "chart/gessou.json",
+   "videoPending": true
   },
   {
    "id": "cataclysm-cry",
@@ -536,7 +563,8 @@
    "illust": "A4ri//404-*[ Based on Arcaea ]",
    "charter": "Apl",
    "audio": "preview/cataclysm-cry.mp3",
-   "chart": "chart/cataclysm-cry.json"
+   "chart": "chart/cataclysm-cry.json",
+   "video": "fn6VGhrOtTY"
   },
   {
    "id": "toy-rhapsody-finale",
@@ -554,7 +582,8 @@
    "illust": "A4ri//404-*",
    "charter": "人偶的絲線",
    "audio": "preview/toy-rhapsody-finale.mp3",
-   "chart": "chart/toy-rhapsody-finale.json"
+   "chart": "chart/toy-rhapsody-finale.json",
+   "video": "OJY4u_X6VfE"
   },
   {
    "id": "go-run-sh1ne",
@@ -591,7 +620,8 @@
    "charter": "[yuiuy]",
    "audio": "preview/super-symmetry.mp3",
    "chart": "chart/super-symmetry.json",
-   "plus": true
+   "plus": true,
+   "video": "rpLy3JnnAf0"
   },
   {
    "id": "rainshower",
@@ -609,7 +639,8 @@
    "illust": "A4ri//404-*",
    "audio": "preview/rainshower.mp3",
    "chart": "chart/rainshower.json",
-   "charter": "沐浴於雨下之人."
+   "charter": "沐浴於雨下之人.",
+   "video": "zoCo8QeYO1k"
   },
   {
    "id": "solarorbit-connected-with-the-espabrothe",
@@ -628,7 +659,8 @@
    "charter": "- you know what to do -",
    "audio": "preview/solarorbit-connected-with-the-espabrothe.mp3",
    "chart": "chart/solarorbit-connected-with-the-espabrothe.json",
-   "plus": true
+   "plus": true,
+   "videoPending": true
   },
   {
    "id": "hatsune-concerto-no-01-suisei",
@@ -646,7 +678,8 @@
    "illust": "小田こがね(Oda Kogane)",
    "charter": "Astr No.04 - ' YapUrIl' -",
    "audio": "preview/hatsune-concerto-no-01-suisei.mp3",
-   "chart": "chart/hatsune-concerto-no-01-suisei.json"
+   "chart": "chart/hatsune-concerto-no-01-suisei.json",
+   "videoPending": true
   },
   {
    "id": "ogyarinizer",
@@ -665,7 +698,8 @@
    "audio": "preview/ogyarinizer.mp3",
    "chart": "chart/ogyarinizer.json",
    "illust": "誰來讓這四個月小寶寶別哭了(汗) [ Based on 金子ある ]",
-   "plus": true
+   "plus": true,
+   "video": "SUV2zhFz62c"
   },
   {
    "id": "trick-master",
@@ -701,7 +735,8 @@
    "illust": "A4ri//404-*[ Based on Arcaea ]",
    "charter": "Fractured Anchor - Aeterna -",
    "audio": "preview/riven-pilgrimage.mp3",
-   "chart": "chart/riven-pilgrimage.json"
+   "chart": "chart/riven-pilgrimage.json",
+   "video": "fZT8V5ZxvJ4"
   },
   {
    "id": "phantom-crisis",
@@ -719,7 +754,8 @@
    "illust": "A4ri//404-*",
    "charter": "Yui",
    "audio": "preview/phantom-crisis.mp3",
-   "chart": "chart/phantom-crisis.json"
+   "chart": "chart/phantom-crisis.json",
+   "videoPending": true
   },
   {
    "id": "antikythera",
@@ -737,7 +773,8 @@
    "illust": "A4ri//404-*",
    "charter": "Lost piano feat. Yui",
    "audio": "preview/antikythera.mp3",
-   "chart": "chart/antikythera.json"
+   "chart": "chart/antikythera.json",
+   "video": "Jdyi0aRNwgA"
   },
   {
    "id": "0-0000034",
@@ -755,7 +792,8 @@
    "illust": "むさぬりゆ",
    "charter": "To Meet One's Beloved",
    "audio": "preview/0-0000034.mp3",
-   "chart": "chart/0-0000034.json"
+   "chart": "chart/0-0000034.json",
+   "videoPending": true
   },
   {
    "id": "supernova",
@@ -773,7 +811,8 @@
    "illust": "A4ri//404-*",
    "charter": "未知的旅途 - 超新星-",
    "audio": "preview/supernova.mp3",
-   "chart": "chart/supernova.json"
+   "chart": "chart/supernova.json",
+   "video": "d4yD4H4GgZg"
   },
   {
    "id": "if-infinity",
@@ -791,7 +830,8 @@
    "illust": "A4ri//404-* [ Based on Simple ]",
    "charter": "∞",
    "audio": "preview/if-infinity.mp3",
-   "chart": "chart/if-infinity.json"
+   "chart": "chart/if-infinity.json",
+   "video": "d3wKWuJGSnw"
   },
   {
    "id": "un",
@@ -810,7 +850,8 @@
    "charter": "nu",
    "audio": "preview/un.mp3",
    "chart": "chart/un.json",
-   "plus": true
+   "plus": true,
+   "video": "5l7KhZ1MxpE"
   },
   {
    "id": "entrance-to-the-chaos",
@@ -828,7 +869,8 @@
    "illust": "liz-ane[ Based on Phigros ]",
    "charter": "FInal Chaos in Mystery......",
    "audio": "preview/entrance-to-the-chaos.mp3",
-   "chart": "chart/entrance-to-the-chaos.json"
+   "chart": "chart/entrance-to-the-chaos.json",
+   "video": "6PngDZT1cec"
   },
   {
    "id": "xaleid-scopix",
@@ -847,7 +889,8 @@
    "charter": "Final \"PRISM\"",
    "audio": "preview/xaleid-scopix.mp3",
    "chart": "chart/xaleid-scopix.json",
-   "plus": true
+   "plus": true,
+   "videoPending": true
   },
   {
    "id": "younithm",
@@ -865,7 +908,8 @@
    "illust": "@chunithm-Linked Verse",
    "charter": "- LINK VERSE | X - VERSE",
    "audio": "preview/younithm.mp3",
-   "chart": "chart/younithm.json"
+   "chart": "chart/younithm.json",
+   "video": "c_4MH7rcFnw"
   },
   {
    "id": "exoplanetary-mirage",
@@ -884,7 +928,8 @@
    "charter": "Orbital Velocity : ????.? km/s",
    "audio": "preview/exoplanetary-mirage.mp3",
    "chart": "chart/exoplanetary-mirage.json",
-   "plus": true
+   "plus": true,
+   "video": "zSp2P7bSbFc"
   },
   {
    "id": "kaijuu-ni-naritai",
@@ -903,7 +948,8 @@
    "charter": "請求檢索譜師精神狀態(@April_Yui4444)",
    "audio": "preview/kaijuu-ni-naritai.mp3",
    "chart": "chart/kaijuu-ni-naritai.json",
-   "plus": true
+   "plus": true,
+   "videoPending": true
   },
   {
    "id": "hate",
@@ -922,7 +968,8 @@
    "audio": "preview/hate.mp3",
    "chart": "chart/hate.json",
    "illust": "はて，果て*[ Based on Phigros ]",
-   "plus": true
+   "plus": true,
+   "video": "VHFJjLc3dTg"
   },
   {
    "id": "once-forgotten-nothing-remains",
@@ -941,7 +988,8 @@
    "charter": "No one remember Us. (AprilYui x Yukitake x HoshimiyaEna)",
    "audio": "preview/once-forgotten-nothing-remains.mp3",
    "chart": "chart/once-forgotten-nothing-remains.json",
-   "plus": true
+   "plus": true,
+   "videoPending": true
   },
   {
    "id": "melodique",
@@ -959,7 +1007,8 @@
    "illust": "@chunithm-Linked Verse",
    "charter": "Memoir of [ YOUNITHM ]",
    "audio": "preview/melodique.mp3",
-   "chart": "chart/melodique.json"
+   "chart": "chart/melodique.json",
+   "videoPending": true
   },
   {
    "id": "acta-est-fabula-plaudite",
@@ -977,7 +1026,8 @@
    "charter": "The Final Act, And Good Night.",
    "audio": "preview/acta-est-fabula-plaudite.mp3",
    "chart": "chart/acta-est-fabula-plaudite.json",
-   "illust": "Vespertilio Nocturne"
+   "illust": "Vespertilio Nocturne",
+   "video": "-CQxbFJHueU"
   },
   {
    "id": "un-extra",
@@ -1015,7 +1065,8 @@
    "illust": "Nox Silva",
    "audio": "preview/nox-silva.mp3",
    "chart": "chart/nox-silva-extra.json",
-   "plus": true
+   "plus": true,
+   "video": "ULOCEt5VPvk"
   },
   {
    "id": "dread-area-extra",
@@ -1239,6 +1290,24 @@
    "chart": "chart/straight-into-the-lights.json",
    "illust": "Asteria × Axiom",
    "plus": true
+  },
+  {
+   "id": "psi",
+   "title": "プシ",
+   "sub": "",
+   "ver": 5,
+   "kind": "Master",
+   "bpm": "174",
+   "meter": "",
+   "level": 17,
+   "constant": 17.1,
+   "dur": "4:11",
+   "notes": 3939,
+   "composer": "r-906 feat.初音ミク[ From 39ch オリジナルソング第二弾 ]",
+   "charter": "a-4ri feat.しがつゆい",
+   "audio": "preview/psi.mp3",
+   "chart": "chart/psi.json",
+   "illust": "はきゅ"
   }
  ]
 }
