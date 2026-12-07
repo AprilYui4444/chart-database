@@ -17,7 +17,8 @@
    "charter": "Cosmological Constant",
    "audio": "preview/about-the-universe.mp3",
    "chart": "chart/about-the-universe.json",
-   "illust": "Spacetime Curvature"
+   "illust": "Spacetime Curvature",
+   "video": "zhtC3sKK1tk"
   },
   {
    "id": "linked-tune",
@@ -108,14 +109,14 @@
    "level": 14,
    "constant": 14.6,
    "dur": "2:32",
-   "notes": 788,
+   "notes": 787,
    "composer": "Sound Artz [ From Chunithm ]",
    "illust": "A4ri//404-*",
    "charter": "Yuia 4k2160",
    "audio": "preview/vibes-2k20.mp3",
    "chart": "chart/vibes-2k20.json",
    "plus": true,
-   "videoPending": true
+   "video": "_BrnLR5ogjY"
   },
   {
    "id": "hemisphere",
@@ -271,7 +272,7 @@
    "charter": "Yui - 回家的道路 -",
    "audio": "preview/way-home.mp3",
    "chart": "chart/way-home.json",
-   "videoPending": true
+   "video": "sYalwjC252E"
   },
   {
    "id": "axium-divergence",
@@ -601,7 +602,8 @@
    "illust": "A4ri//404-*[ Based on ばやちゃお ]",
    "charter": "Go! Run! Sh1ne!",
    "audio": "preview/go-run-sh1ne.mp3",
-   "chart": "chart/go-run-sh1ne.json"
+   "chart": "chart/go-run-sh1ne.json",
+   "video": "8f1xq2Woths"
   },
   {
    "id": "super-symmetry",
@@ -679,7 +681,7 @@
    "charter": "Astr No.04 - ' YapUrIl' -",
    "audio": "preview/hatsune-concerto-no-01-suisei.mp3",
    "chart": "chart/hatsune-concerto-no-01-suisei.json",
-   "videoPending": true
+   "video": "kdj-YT6Z5Qg"
   },
   {
    "id": "ogyarinizer",
@@ -717,7 +719,8 @@
    "charter": "Trick or Treat ~ ?",
    "audio": "preview/trick-master.mp3",
    "chart": "chart/trick-master.json",
-   "illust": "A4ri//404-*[ Based on Arcaea ]"
+   "illust": "A4ri//404-*[ Based on Arcaea ]",
+   "video": "_nL_xZryQrs"
   },
   {
    "id": "riven-pilgrimage",
@@ -793,7 +796,7 @@
    "charter": "To Meet One's Beloved",
    "audio": "preview/0-0000034.mp3",
    "chart": "chart/0-0000034.json",
-   "videoPending": true
+   "video": "fard33kkrhI"
   },
   {
    "id": "supernova",
@@ -890,7 +893,7 @@
    "audio": "preview/xaleid-scopix.mp3",
    "chart": "chart/xaleid-scopix.json",
    "plus": true,
-   "videoPending": true
+   "video": "FaGkueqH1f8"
   },
   {
    "id": "younithm",
@@ -949,7 +952,7 @@
    "audio": "preview/kaijuu-ni-naritai.mp3",
    "chart": "chart/kaijuu-ni-naritai.json",
    "plus": true,
-   "videoPending": true
+   "video": "LaW4xJ9aZDk"
   },
   {
    "id": "hate",
@@ -989,7 +992,7 @@
    "audio": "preview/once-forgotten-nothing-remains.mp3",
    "chart": "chart/once-forgotten-nothing-remains.json",
    "plus": true,
-   "videoPending": true
+   "video": "pBbUy2IFzCo"
   },
   {
    "id": "melodique",
@@ -1008,7 +1011,7 @@
    "charter": "Memoir of [ YOUNITHM ]",
    "audio": "preview/melodique.mp3",
    "chart": "chart/melodique.json",
-   "videoPending": true
+   "video": "7aspyEkK_yo"
   },
   {
    "id": "acta-est-fabula-plaudite",
@@ -1046,7 +1049,8 @@
    "charter": "",
    "audio": "preview/un.mp3",
    "chart": "chart/un-extra.json",
-   "plus": true
+   "plus": true,
+   "video": "5XkaoMYGgGU"
   },
   {
    "id": "nox-silva-extra",
@@ -1085,7 +1089,8 @@
    "charter": "",
    "audio": "preview/dread-area.mp3",
    "chart": "chart/dread-area-extra.json",
-   "plus": true
+   "plus": true,
+   "video": "ggIqFnU_7Ao"
   },
   {
    "id": "true-home-true-world",
@@ -1162,7 +1167,8 @@
    "charter": "ZERØ//OVERRIDE \"歸零的世界\"",
    "audio": "preview/desultory-signals.mp3",
    "chart": "chart/desultory-signals.json",
-   "illust": "Les Échos de la Fin\"終焉的殘響\""
+   "illust": "Les Échos de la Fin\"終焉的殘響\"",
+   "video": "g-VSoIWTru0"
   },
   {
    "id": "message",
@@ -1181,7 +1187,8 @@
    "audio": "preview/message.mp3",
    "chart": "chart/message.json",
    "illust": "神居冰绘 feat. 祈莲",
-   "plus": true
+   "plus": true,
+   "video": "bSR8MId5Z6Q"
   },
   {
    "id": "what-do-you-want-more-than-a-happy-ending",
@@ -1199,7 +1206,8 @@
    "charter": "歡迎回到Phigros！",
    "audio": "preview/what-do-you-want-more-than-a-happy-ending.mp3",
    "chart": "chart/what-do-you-want-more-than-a-happy-ending.json",
-   "illust": "A4ri//404-*[ Based on Phigros ]"
+   "illust": "A4ri//404-*[ Based on Phigros ]",
+   "video": "MH2EeWRHoh0"
   },
   {
    "id": "anu",
@@ -1218,7 +1226,8 @@
    "audio": "preview/anu.mp3",
    "chart": "chart/anu.json",
    "illust": "A4ri//404-*",
-   "plus": true
+   "plus": true,
+   "video": "hmlUq6NhAy0"
   },
   {
    "id": "lucidomnia",
@@ -1237,7 +1246,8 @@
    "audio": "preview/lucidomnia.mp3",
    "chart": "chart/lucidomnia.json",
    "illust": "A4ri//404-*",
-   "badge": "ORIGINAL"
+   "badge": "ORIGINAL",
+   "video": "LklWM-xz53w"
   },
   {
    "id": "co5m1c-r4ilr0ad",
@@ -1255,7 +1265,8 @@
    "charter": "敬，奔赴群星的列車.",
    "audio": "preview/co5m1c-r4ilr0ad.mp3",
    "chart": "chart/co5m1c-r4ilr0ad.json",
-   "illust": "A4ri//404-*"
+   "illust": "A4ri//404-*",
+   "video": "i77ilyoSCVg"
   },
   {
    "id": "saihate",
@@ -1273,7 +1284,8 @@
    "charter": "- 童話的盡頭 - SyauiHaptriL",
    "audio": "preview/saihate.mp3",
    "chart": "chart/saihate.json",
-   "illust": "A4ri//404-*"
+   "illust": "A4ri//404-*",
+   "video": "NrtuSXQJO3E"
   },
   {
    "id": "straight-into-the-lights",
@@ -1327,11 +1339,12 @@
    "dur": "2:48",
    "notes": 1457,
    "composer": "佐藤乃子(@n_nc310)",
-   "charter": "",
+   "charter": "一顆無害的魔法草莓大福♡（？）",
    "illust": "A4ri//404-*",
    "audio": "preview/kore-wa-suteki-na-mahou.mp3",
    "chart": "chart/kore-wa-suteki-na-mahou.json",
-   "plus": true
+   "plus": true,
+   "video": "-Fk-Yb7LHeE"
   },
   {
    "id": "kore-wa-suteki-na-mahou-extra",
@@ -1346,10 +1359,49 @@
    "dur": "2:48",
    "notes": 1666,
    "composer": "佐藤乃子(@n_nc310)",
-   "charter": "",
+   "charter": "Pèrfĕçť-Mäĝiç☆",
    "illust": "A4ri//404-*",
    "audio": "preview/kore-wa-suteki-na-mahou.mp3",
-   "chart": "chart/kore-wa-suteki-na-mahou-extra.json"
+   "chart": "chart/kore-wa-suteki-na-mahou-extra.json",
+   "video": "Hjhl0laYafc"
+  },
+  {
+   "id": "tsunagite",
+   "title": "系ぎて",
+   "sub": "",
+   "ver": 4,
+   "kind": "Master",
+   "bpm": "38.8 – 177.6",
+   "meter": "",
+   "level": 16,
+   "constant": 16.2,
+   "dur": "2:51",
+   "notes": 1300,
+   "composer": "rintaro soma[ From MaiMai ]",
+   "charter": "Our Tsumugu",
+   "illust": "Shinichiro Miyazaki (@SEGA)",
+   "audio": "preview/tsunagite.mp3",
+   "chart": "chart/tsunagite.json",
+   "video": "KMBF1QX8LPQ"
+  },
+  {
+   "id": "tsunagite-extra",
+   "title": "系ぎて",
+   "sub": "",
+   "ver": 4,
+   "kind": "Extra",
+   "bpm": "38.8 – 177.6",
+   "meter": "",
+   "level": 20,
+   "constant": 20.4,
+   "dur": "2:51",
+   "notes": 2023,
+   "composer": "rintaro soma[ From MaiMai ]",
+   "charter": "Astr Memories",
+   "illust": "Shinichiro Miyazaki (@SEGA)",
+   "audio": "preview/tsunagite.mp3",
+   "chart": "chart/tsunagite-extra.json",
+   "video": "yVL-JUUy670"
   }
  ]
 }
